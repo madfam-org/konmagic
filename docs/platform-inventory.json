@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "product": "konmagic",
+  "service": "konmagic",
+  "owner": "konmagic",
+  "coverage": "partial",
+  "source_revision": "b1244c6ea39f1a382d7578410476cec33848e54f",
+  "observed_at": "2026-12-09T13:22:43+00:00",
+  "capabilities": [
+    {
+      "id": "file-preview",
+      "label": "Previsualizar un archivo o una carpeta",
+      "job": "Examinar un origen en el visor nativo de archivos y carpetas.",
+      "audience": "platform_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/b1244c6ea39f1a382d7578410476cec33848e54f/docs/guide/previews.md",
+      "surfaces": [
+        {
+          "kind": "native",
+          "entry": "View file / folder",
+          "action": "read",
+          "access": "local_client",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/b1244c6ea39f1a382d7578410476cec33848e54f/docs/guide/previews.md"
+        }
+      ],
+      "offers": []
+    }
+  ]
+}
