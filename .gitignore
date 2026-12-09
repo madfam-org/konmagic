@@ -17,3 +17,5 @@ __pycache__/
 !docs/assets/screenshots/*.png
 !docs/assets/screenshots/manifest.json
 !Resources/Artwork/*.png
+# Reviewed, source-owned capability metadata.
+!docs/platform-inventory.json
