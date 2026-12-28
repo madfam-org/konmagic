@@ -4,8 +4,8 @@
   "service": "konmagic",
   "owner": "konmagic",
   "coverage": "partial",
-  "source_revision": "b1244c6ea39f1a382d7578410476cec33848e54f",
-  "observed_at": "2026-12-09T13:22:43+00:00",
+  "source_revision": "a949ec1af5213f085a32662fbfb9a4f525662eb3",
+  "observed_at": "2026-12-28T07:56:51+00:00",
   "capabilities": [
     {
       "id": "file-preview",
@@ -13,7 +13,7 @@
       "job": "Examinar un origen en el visor nativo de archivos y carpetas.",
       "audience": "platform_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/konmagic/blob/b1244c6ea39f1a382d7578410476cec33848e54f/docs/guide/previews.md",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/SourcePreview.swift#L137-L163",
       "surfaces": [
         {
           "kind": "native",
@@ -21,7 +21,88 @@
           "action": "read",
           "access": "local_client",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/konmagic/blob/b1244c6ea39f1a382d7578410476cec33848e54f/docs/guide/previews.md"
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/docs/guide/previews.md#L3-L14",
+          "setup": "docs/guide/previews.md"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "catalogue-search",
+      "label": "Buscar en el catálogo local",
+      "job": "Localizar archivos por nombre, ruta o etiqueta y consultar el texto ya indexado con los filtros del catálogo.",
+      "audience": "platform_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/docs/guide/content.md#L42-L46",
+      "surfaces": [
+        {
+          "kind": "native",
+          "entry": "Names, paths & tags",
+          "action": "read",
+          "access": "local_client",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/CatalogueExplorer.swift#L96-L97",
+          "setup": "docs/guide/content.md"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "placement-preview",
+      "label": "Revisar los destinos del borrador",
+      "job": "Comparar cada origen seleccionado con su destino propuesto antes de asignarlo o copiarlo. La vista previa conserva los nombres de salida elegidos a mano.",
+      "audience": "platform_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/JourneySupport.swift#L10-L20",
+      "surfaces": [
+        {
+          "kind": "native",
+          "entry": "Preview exact destinations…",
+          "action": "read",
+          "access": "local_client",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/CatalogueExplorer.swift#L573-L585",
+          "setup": "docs/guide/content.md"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "scan-comparison",
+      "label": "Comparar dos observaciones del disco",
+      "job": "Revisar cambios de metadatos entre dos registros de la misma carpeta raíz. Un archivo ausente puede deberse a un filtro o a una lectura parcial.",
+      "audience": "platform_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/ScanComparisonUI.swift#L33-L41",
+      "surfaces": [
+        {
+          "kind": "native",
+          "entry": "Compare scans…",
+          "action": "read",
+          "access": "local_client",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/DiskLensController.swift#L337-L342",
+          "setup": "docs/guide/evidence.md"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "duplicate-candidates",
+      "label": "Localizar posibles duplicados",
+      "job": "Agrupar archivos por tamaño lógico para decidir cuáles conviene verificar. Confirmar la coincidencia del contenido requiere una comprobación aparte.",
+      "audience": "platform_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/DuplicateReview.swift#L19-L26",
+      "surfaces": [
+        {
+          "kind": "native",
+          "entry": "Duplicate evidence…",
+          "action": "read",
+          "access": "local_client",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/konmagic/blob/a949ec1af5213f085a32662fbfb9a4f525662eb3/Sources/DuplicateReview.swift#L82-L88",
+          "setup": "docs/guide/evidence.md"
         }
       ],
       "offers": []
